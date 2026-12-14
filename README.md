@@ -1,4 +1,6 @@
-# Spotify User Behavior Analysis & Dashboard
+# Streaming User Behaviour Analysis (synthetic dataset)
+
+> 50,000 synthetic user records. The findings illustrate the method, not real user behaviour.
 
 ![Dashboard Preview](./assets/dashboard_spotify_user_behavior.png)
 
